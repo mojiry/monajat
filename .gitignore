@@ -1,0 +1,12 @@
+# build output (made by tools/build.py, published by GitHub Actions)
+dist/
+__pycache__/
+*.pyc
+# never commit
+.env
+.env.*
+*.local.*
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
